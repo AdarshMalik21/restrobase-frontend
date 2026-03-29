@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f4c95d;
+  --foreground: #04030f;
+  --surface: #e7e393;
+  --primary: #dd7230;
+  --secondary: #854d27;
 }
 
 @theme inline {
@@ -14,8 +17,11 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #f4c95d;
+    --foreground: #04030f;
+    --surface: #e7e393;
+    --primary: #dd7230;
+    --secondary: #854d27;
   }
 }
 
