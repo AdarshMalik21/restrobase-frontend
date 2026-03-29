@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import Navbar from "@/app/components/public/Navbar/index";
 import Hero from "@/app/components/public/Hero/index";
 import Menu from "@/app/components/public/Menu/index";
